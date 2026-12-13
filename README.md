@@ -23,7 +23,7 @@ Welcome to **Fynight Music**! This guide is designed to help you get the most ou
 
 ---
 
-## 🛠️ Frequently Asked Questions & Troubleshooting (20+ Common Issues)
+## 🛠️ Frequently Asked Questions & Troubleshooting 
 
 Here are solutions to the most common questions and issues you might experience while using the app:
 
